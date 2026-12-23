@@ -5,6 +5,7 @@
 ![FFmpeg](https://shields.io)
 ![License](https://shields.io)
 
+
 **Pixel & ASCII Studio** は、動画や画像をレトロな「ピクセルアート（ドット絵）」および「アスキーアート（ASCIIアート）」へ自動変換する軽量デスクトップアプリケーションです。  
 **Pixel & ASCII Studio** is a lightweight desktop application that automatically converts videos and images into retro **Pixel Art** and **ASCII Art** animations.
 
