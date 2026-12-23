@@ -87,27 +87,24 @@ python main_ui.py
 
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
 ### 1. アプリケーションUI・4言語切り替え (Application UI & Multi-language)
-<img width="591" height="597" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
+<img width="400" height="400" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
 ---
 
 ### 2. 静止画のピクセルアート変換 (Image to Pixel Art: Before & After)
 
 | 変換前 (Original) | 変換後 (Pixel Art Output) |
 | :---: | :---: |
-| <img width="400" alt="Pixel_Image_Input" src="https://github.com" /> | <img width="400" alt="Pixel_Image_Output2" src="https://github.com" /> |
+| <img width="400" alt="Pixel_Image_Input" src="https://github.com/user-attachments/assets/629f5448-2b25-48dc-aa21-ee32342b418b" /> | <img width="400" alt="Pixel_Image_Output2" src="https://github.com/user-attachments/assets/e6806a41-e530-4a6c-94d3-200544625d58" /> |
 
 
 ### 3. ピクセル動画変換デモ (Pixel Video Conversion Demo)
 > ※サンプル元動画に音声が含まれていないため無音となっていますが、音声付きの動画を入力した場合は元の音声を保持したまま自動同期されます。  
 > *(Note: This demo video has no sound because the original sample video is silent. When an input video contains audio, the tool automatically preserves and syncs the original audio track.)*
 
-
 > https://github.com/user-attachments/assets/5240f91d-755e-4196-93de-6626717870ef
-
 ---
-
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
-> <img width="800" height="533" alt="ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/434797ea-198d-4d76-b701-090de3a192ff" />
+<img width="400" height="400" alt="ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/434797ea-198d-4d76-b701-090de3a192ff" />
 
 
 
