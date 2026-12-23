@@ -106,5 +106,12 @@ python main_ui.py
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
 <img width="400" height="400" alt="ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/434797ea-198d-4d76-b701-090de3a192ff" />
 
+## 📄 ライセンス (License)
+
+本プロジェクトは **PolyForm Noncommercial License 1.0.0** の下で公開されており、個人利用・学習・採用選考での評価目的に限り無償でご利用いただけます。  
+商用利用（再販、有料サービスへの組み込み、企業内での業務利用など）をご希望の場合は、事前に下記までお問い合わせください。
+
+This project is licensed under the **PolyForm Noncommercial License 1.0.0** (free for personal, educational, and portfolio evaluation purposes only).  
+For commercial licensing inquiries (resale, integration into commercial products, or business use), please contact: **[vihai60@gmail.com]**
 
 
