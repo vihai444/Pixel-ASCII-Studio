@@ -1,0 +1,16 @@
+Ver0.6
+
+Name:Pixel_Video_Input3
+Video: Dancing skeleton on black background
+Link: https://pixabay.com/videos/skeleton-human-skeleton-dance-133143/
+Pixel Size:4, Color Levels:8, Anim FPS: 12
+
+Name:Pixel_Image_Input
+Picture: Close-up of black fantasy chess pieces on a chessboard in dramatic lighting.
+Link: https://pixabay.com/images/search/game/
+PixelSize:6, Color Levels:8
+
+Name:ASCII_Art_Input
+Picture: Red pagoda and Nachi Falls in Japan’s misty mountains.
+Link: https://pixabay.com/photos/landscape-waterfall-temple-pagoda-10551747/
+ASCII Scale: 8
