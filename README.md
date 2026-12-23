@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-Audio%2FVideo%20Sync-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
+![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-red.svg)
 
 
 **Pixel & ASCII Studio** は、動画や画像をレトロな「ピクセルアート（ドット絵）」および「アスキーアート（ASCIIアート）」へ自動変換する軽量デスクトップアプリケーションです。  
