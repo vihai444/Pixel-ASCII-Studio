@@ -86,7 +86,10 @@ python main_ui.py
 
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
 
-> *※ここにアプリのUI画面や、変換前後の比較画像（Before / After）を配置してください。*
-> - `assets/ui_demo.png`
-> - `assets/pixel_comparison.png`
-> - `assets/ascii_result.png`
+<img width="591" height="597" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
+<img width="1920" height="1280" alt="Pixel_Image_Input" src="https://github.com/user-attachments/assets/629f5448-2b25-48dc-aa21-ee32342b418b" />
+<img width="800" height="533" alt="Pixel_Image_Output2" src="https://github.com/user-attachments/assets/e6806a41-e530-4a6c-94d3-200544625d58" />
+
+
+
+
