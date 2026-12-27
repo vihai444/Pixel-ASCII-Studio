@@ -1,5 +1,3 @@
-# Pixel & ASCII Studio v2.3
-
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-Audio%2FVideo%20Sync-orange.svg)
@@ -46,6 +44,40 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
 
+****************
+> ※以下の画像・動画は旧バージョン (v2.3) のものです。
+### 1. アプリケーションUI
+<img width="400" height="400" alt="Ver2 3Ui_demo" src="https://github.com/user-attachments/assets/3a2e7da9-004c-45c3-8d03-cacb82319bde" />
+
+
+
+
+---
+
+### 2. 静止画のピクセルアート変換 (Image to Pixel Art: Before & After)
+
+| 変換前 (Original) | 変換後 (Pixel Art Output) |
+| :---: | :---: |
+| <img width="400" alt="ASCII_Art_Input" src="https://github.com/user-attachments/assets/643cf8d5-de84-4e68-9aee-2b2ea5f47791" /> | <img width="400" alt="Ver2 3Pixel_Image_Output" src="https://github.com/user-attachments/assets/40f4376b-ba13-48dd-b008-8cb4f8f372cf" /> |
+
+
+### 3. ピクセル動画変換デモ (Pixel Video Conversion Demo)
+> ※サンプル元動画に音声が含まれていないため無音となっていますが、音声付きの動画を入力した場合は元の音声を保持したまま自動同期されます。  
+> *(Note: This demo video has no sound because the original sample video is silent. When an input video contains audio, the tool automatically preserves and syncs the original audio track.)*
+
+
+
+
+
+
+> 
+---
+### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
+<img width="400" height="400" alt="Ver2 3ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/a88ab20a-5ceb-4a25-9fce-1ba3be380b47" />
+
+
+---
+**************
 > ※以下の画像・動画は旧バージョン (v1.0) のものです。
 ### 1. アプリケーションUI・4言語切り替え (Application UI & Multi-language)
 <img width="400" height="400" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
