@@ -144,3 +144,35 @@ TRANSLATIONS = {
         "err_msg": "Quá trình xử lý gặp lỗi:\n"
     }
 }
+
+_KEYS = ["lbl_color", "lbl_tol", "chk_cut", "chk_line", "out_mp4", "out_png", "out_sheet",
+         "btn_play", "btn_stop", "btn_start", "btn_end", "lbl_range", "info", "warn_range"]
+_NEW = {
+    "ja": ["色数:", "背景の許容差:", "背景を除去", "1px 輪郭線", "MP4 (音声付)", "PNG 連番", "スプライトシート",
+           "▶ 再生", "■ 停止", "開始に設定", "終了に設定", "範囲 (開始 - 終了):", "フレーム {k}/{n}｜高さ {h} ドット｜出力 {w}x{v}", "フレーム範囲が正しくありません"],
+    "en": ["Colors:", "Background tolerance:", "Remove background", "1px outline", "MP4 (audio)", "PNG frames", "Sprite sheet",
+           "▶ Play", "■ Stop", "Set start", "Set end", "Range (start - end):", "Frame {k}/{n} | height {h} blocks | output {w}x{v}", "Invalid frame range"],
+    "zh": ["颜色数:", "背景容差:", "去除背景", "1px 描边", "MP4 (含音频)", "PNG 序列帧", "精灵图",
+           "▶ 播放", "■ 停止", "设为起点", "设为终点", "范围 (起 - 止):", "帧 {k}/{n}｜高 {h} 格｜输出 {w}x{v}", "帧范围无效"],
+    "vi": ["Số màu:", "Độ lệch nền:", "Tách nền đơn sắc", "Viền 1px", "MP4 (có tiếng)", "Từng frame PNG", "Spritesheet",
+           "▶ Chạy", "■ Dừng", "Đặt làm đầu", "Đặt làm cuối", "Từ frame - đến frame:", "Frame {k}/{n} | nhân vật cao {h} ô | đầu ra {w}x{v}", "Đoạn frame không hợp lệ"],
+}
+for _code, _vals in _NEW.items():
+    TRANSLATIONS[_code].update(zip(_KEYS, _vals))
+
+_KEYS = ["lbl_tol", "out_sheet", "lbl_from", "lbl_to", "info"]
+_NEW = {
+    "ja": ["背景除去の強さ:", "スプライトシート (連番まとめ画像)", "書き出し：開始フレーム", "終了フレーム", "フレーム {k}/{n}｜範囲全体のスプライト {s} ドット｜動画 {w}x{v}"],
+    "en": ["Background removal strength:", "Sprite sheet", "Export from frame", "to frame", "Frame {k}/{n} | sprite size for range: {s} blocks | video {w}x{v}"],
+    "zh": ["去背景强度:", "精灵图 (帧拼合图)", "导出起始帧", "结束帧", "帧 {k}/{n}｜整段精灵尺寸 {s} 格｜视频 {w}x{v}"],
+    "vi": ["Mức xóa nền:", "Ảnh ghép frame (spritesheet)", "Xuất từ frame", "đến frame", "Frame {k}/{n} | khung sprite cả đoạn: {s} ô | video {w}x{v}"],
+}
+for _code, _vals in _NEW.items():
+    TRANSLATIONS[_code].update(zip(_KEYS, _vals))
+
+for _code, _a, _b in [("ja", "横の文字数:", "{w} 文字 x {h} 行"), ("en", "Characters per line:", "{w} chars x {h} lines"),
+                      ("zh", "每行字符数:", "{w} 字符 x {h} 行"), ("vi", "Số ký tự theo chiều ngang:", "{w} ký tự x {h} dòng")]:
+    TRANSLATIONS[_code].update(lbl_chars=_a, info_ascii=_b)
+
+for _code, _a in [("ja", "完了 ✓"), ("en", "Done ✓"), ("zh", "完成 ✓"), ("vi", "Xong ✓")]:
+    TRANSLATIONS[_code]["state_ok"] = _a
