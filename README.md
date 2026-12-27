@@ -80,7 +80,13 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 ---
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
-<img width="400" height="400" alt="Ver2 3ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/a88ab20a-5ceb-4a25-9fce-1ba3be380b47" />
+
+| 変換前 (Original) | 変換後 (Pixel Art Output) |
+| :---: | :---: |
+| <img width="400" alt="deltaworks-wagasa-636870_1920" src="https://github.com/user-attachments/assets/0e49d58f-2f36-4db6-b16c-9c28c47541cc" /> | <img width="400" alt="Ver2 3ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/a88ab20a-5ceb-4a25-9fce-1ba3be380b47" /> |
+
+
+
 
 
 ---
@@ -115,10 +121,8 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 ## 📄 ライセンス (License)
 
-本プロジェクトは **PolyForm Noncommercial License 1.0.0** の下で公開されており、個人利用・学習・採用選考での評価目的に限り無償でご利用いただけます。  
-商用利用（再販、有料サービスへの組み込み、企業内での業務利用など）をご希望の場合は、事前に下記までお問い合わせください。
+本プロジェクトは PolyForm Noncommercial License 1.0.0 の下で公開しています。非商用目的であれば無償でご利用いただけます。商用利用をご希望の場合は、事前にお問い合わせください。
 
-This project is licensed under the **PolyForm Noncommercial License 1.0.0** (free for personal, educational, and portfolio evaluation purposes only).  
-For commercial licensing inquiries (resale, integration into commercial products, or business use), please contact: **[vihai60@gmail.com]**
+This project is licensed under the PolyForm Noncommercial License 1.0.0 (free for noncommercial use). Please contact me for commercial licensing.
 
 
