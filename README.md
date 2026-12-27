@@ -1,3 +1,4 @@
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-Audio%2FVideo%20Sync-orange.svg)
@@ -44,8 +45,8 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
 
-****************
-> ※以下の画像・動画は旧バージョン (v2.3) のものです。
+
+> ##※以下の画像・動画は旧バージョン (v2.3) のものです。
 ### 1. アプリケーションUI
 <img width="400" height="400" alt="Ver2 3Ui_demo" src="https://github.com/user-attachments/assets/3a2e7da9-004c-45c3-8d03-cacb82319bde" />
 
@@ -65,12 +66,12 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 > ※サンプル元動画に音声が含まれていないため無音となっていますが、音声付きの動画を入力した場合は元の音声を保持したまま自動同期されます。  
 > *(Note: This demo video has no sound because the original sample video is silent. When an input video contains audio, the tool automatically preserves and syncs the original audio track.)*
 
+###変換前 (Original) 
+> https://github.com/user-attachments/assets/9787642f-d041-4f1b-a8fd-6b5a838c20fc
 
+###変換後 (Pixel Output) 
+> https://github.com/user-attachments/assets/90401ac0-8d03-4067-b4c4-515d721625bb
 
-
-
-
-> 
 ---
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
 <img width="400" height="400" alt="Ver2 3ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/a88ab20a-5ceb-4a25-9fce-1ba3be380b47" />
@@ -78,7 +79,7 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 ---
 **************
-> ※以下の画像・動画は旧バージョン (v1.0) のものです。
+>## ※以下の画像・動画は旧バージョン (v1.0) のものです。
 ### 1. アプリケーションUI・4言語切り替え (Application UI & Multi-language)
 <img width="400" height="400" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
 
