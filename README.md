@@ -1,3 +1,4 @@
+# Pixel & ASCII Studio v2.3
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)
@@ -46,8 +47,15 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
 
 
-> ##※以下の画像・動画は旧バージョン (v2.3) のものです。
+### 最新版 v2.3
+
 ### 1. アプリケーションUI
+- **プレビュー画面**: 再生・停止、フレームスライダー、ウィンドウの拡大と全画面表示 (F11)
+- **書き出し範囲の指定**: 開始フレームと終了フレームを設定
+- **出力の選択**: MP4 / PNG連番 / スプライトシート
+- **背景除去と1px輪郭線**: 除去の強さをスライダーで調整
+- **処理状況の表示**: 進行状況のパーセント表示とプログレスバー
+
 <img width="400" height="400" alt="Ver2 3Ui_demo" src="https://github.com/user-attachments/assets/3a2e7da9-004c-45c3-8d03-cacb82319bde" />
 
 
@@ -66,11 +74,9 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 > ※サンプル元動画に音声が含まれていないため無音となっていますが、音声付きの動画を入力した場合は元の音声を保持したまま自動同期されます。  
 > *(Note: This demo video has no sound because the original sample video is silent. When an input video contains audio, the tool automatically preserves and syncs the original audio track.)*
 
-###変換前 (Original) 
-> https://github.com/user-attachments/assets/9787642f-d041-4f1b-a8fd-6b5a838c20fc
-
-###変換後 (Pixel Output) 
-> https://github.com/user-attachments/assets/90401ac0-8d03-4067-b4c4-515d721625bb
+| 変換前 (Original) | 変換後 (Pixel Output) |
+| :---: | :---: |
+| <video src="https://github.com/user-attachments/assets/9787642f-d041-4f1b-a8fd-6b5a838c20fc" width="400" controls></video> | <video src="https://github.com/user-attachments/assets/90401ac0-8d03-4067-b4c4-515d721625bb" width="400" controls></video> |
 
 ---
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
@@ -78,8 +84,10 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 
 
 ---
-**************
->## ※以下の画像・動画は旧バージョン (v1.0) のものです。
+
+<details>
+<summary>旧バージョン v1.0 の画像・動画を見る (Previous version)</summary>
+
 ### 1. アプリケーションUI・4言語切り替え (Application UI & Multi-language)
 <img width="400" height="400" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
 
@@ -100,6 +108,8 @@ v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見�
 ---
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
 <img width="400" height="400" alt="ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/434797ea-198d-4d76-b701-090de3a192ff" />
+
+</details>
 
 ---
 
