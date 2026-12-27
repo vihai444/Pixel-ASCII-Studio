@@ -1,93 +1,55 @@
-# Pixel & ASCII Studio
+# Pixel & ASCII Studio v2.3
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green.svg)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-Audio%2FVideo%20Sync-orange.svg)
 ![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-red.svg)
 
+動画や画像を「ピクセルアート風」や「アスキーアート」に変換するデスクトップアプリです。
+A desktop app that converts videos and images into pixel-art style and ASCII art.
 
-**Pixel & ASCII Studio** は、動画や画像をレトロな「ピクセルアート（ドット絵）」および「アスキーアート（ASCIIアート）」へ自動変換する軽量デスクトップアプリケーションです。  
-**Pixel & ASCII Studio** is a lightweight desktop application that automatically converts videos and images into retro **Pixel Art** and **ASCII Art** animations.
+## 開発背景 (Background)
 
----
+ゲーム開発や映像制作で、通常の映像や3Dレンダー素材をレトロゲーム風に変換する作業を手軽にするために制作しました。
 
-## 🎯 開発背景と実用性 (Background & Practical Value)
+## 主な機能 (Features)
 
-ゲーム開発（2Dドット絵のプロトタイプ制作）や3DCG・映像制作の現場では、通常の映像や3Dレンダー素材をレトロゲーム風に変換するニーズが多くあります。しかし、既存の商用ソフト（Adobe Premiere Pro や After Effects など）では複数のエフェクトを手動で組み合わせる必要があり、ASCIIアートの書き出しには有料プラグインが必要になります。
+- **ピクセル動画**: 音声付きMP4、PNG連番、スプライトシートを出力。出力するフレーム範囲を指定可能
+- **ピクセル画像**: 背景除去した透過PNGを出力
+- **背景除去と輪郭線**: 単色背景を透過。色付き背景ではブレた部分を半透明に処理。1px輪郭線
+- **アスキーアート**: 横40〜300文字。`.txt` / `.png` / 描画アニメーション `.mp4`
+- **プレビュー**: 再生・停止、フレームスライダー、処理状況の表示
+- **4言語対応**: 日本語 / English / 中文 / Tiếng Việt
 
-本ツールは、**「ワンクリックでの自動化」「完全オフライン・無料」「音声の完全同期」** を実現するために開発しました。
+## v2.3の改善点 (What's new)
 
-### 既存ツールとの比較 (Comparison with Commercial Software)
+- 色の減らし方を変更（チャンネルごとの階調化 → k-meansによる共通パレット）
+- プレビュー画面、背景除去、スプライト出力を追加
+- ASCIIアートの縦横比の崩れを修正
 
-| 比較項目 (Feature) | Adobe Premiere Pro / After Effects | **Pixel & ASCII Studio (本ツール)** |
-| :--- | :--- | :--- |
-| **操作の手軽さ (Workflow)** | 調整レイヤーを作成し、3つのエフェクト（モザイク・ポスタリゼーション・時間ポスタリゼーション）を手動設定 | **ワンクリック自動化：** ファイル選択とスライダー調整のみで即座に書き出し |
-| **コスト・動作環境 (Cost & Spec)** | 有料サブスクリプション・高スペックPCが必要 | **完全無料・超軽量：** Python環境のみで低スペックPCでも高速動作 |
-| **ASCIIアート機能 (ASCII Art)** | 標準機能なし（外部有料プラグインや複雑なエクスプレッションが必要） | **標準搭載：** 自動コントラスト補正付きで `.txt` / `.png` / `.mp4` を同時出力 |
+## 技術スタック (Tech Stack)
 
----
+Python / Tkinter（マルチスレッド） / OpenCV / NumPy / FFmpeg (`imageio-ffmpeg`)
 
-## ✨ 主な機能 (Key Features)
+## 使い方 (Usage)
 
-1. **ピクセル動画変換 (Pixel Video with Audio Sync):**
-   - ドットサイズ（Pixel Size）、階調数（Color Levels）、アニメーションFPS（Anim FPS）を自由に調整可能。
-   - 元の動画の音声を保持したまま、実時間ベースのフレーム計算により **音ズレ（Audio/Video Desync）を完全に防止**。
-2. **ピクセル画像変換 (Pixel Image):**
-   - 静止画（`.jpg`, `.png`）をレトロゲーム風のドット絵に変換し、劣化のないニアレストネイバー法（`INTER_NEAREST`）で鮮明に出力。
-3. **アスキーアート生成＆描画アニメーション (ASCII Art & Live Rendering):**
-   - 局所コントラスト補正（**CLAHE**）とエッジ強調処理により、暗い部分（黒マスクや影など）のディテールも潰さずに文字化。
-   - 出力形式（`.txt` テキスト / `.png` プレビュー画像 / `.mp4` 描画過程アニメーション動画）をチェックボックスで柔軟に選択可能。
-4. **4言語リアルタイム切り替え (Multi-language i18n Support):**
-   - **日本語 / English / 中文 / Tiếng Việt** をアプリ再起動なしで即座に切り替え可能。
-5. **コンテキスト適応型UI (Context-Aware UI):**
-   - 選択した変換モードに応じて不要なスライダーを自動的に非表示化し、ウィンドウサイズを最適化。
-
----
-
-## 🛠 技術スタックと工夫した点 (Tech Stack & Technical Highlights)
-
-- **言語 / UI:** Python, Tkinter（マルチスレッド `threading` 実装により、動画書き出し中のUIフリーズを防止）
-- **画像処理:** OpenCV (`cv2`), NumPy
-  - `INTER_LINEAR`（縮小）＋ `INTER_NEAREST`（拡大）の組み合わせによるシャープなドット表現。
-  - `CLAHE` アルゴリズムとアンシャープマスクによるASCII変換時の視認性向上。
-- **映像・音声エンコード:** FFmpeg (`imageio-ffmpeg`)
-  - ブラウザやスマートフォンでも再生可能な `H.264 (libx264)` + `AAC` 形式で自動エンコード。
-
----
-
-## 📁 ディレクトリ構成 (Project Structure)
-
-```text
-PixelStudio/
-├── main_ui.py            # メインGUI・マルチスレッド制御 (Main UI & Threading)
-├── processor.py          # 画像・動画・ASCII変換コアロジック (Core Processing Engine)
-├── languages.py          # 4言語対応辞書データ (i18n Localization Dictionary)
-├── Run_PixelStudio.bat   # Windows用ワンクリック起動スクリプト (Quick Launcher)
-├── requirements.txt      # 依存ライブラリ一覧 (Dependencies)
-└── README.md             # プロジェクト説明書 (Documentation)
 ```
-
----
-
-## 🚀 セットアップと実行方法 (Installation & Usage)
-
-### 1. 依存ライブラリのインストール (Install Dependencies)
-```bash
 pip install -r requirements.txt
-```
-
-### 2. アプリの起動 (Run the Application)
-- **Windowsの場合:** `Run_PixelStudio.bat` をダブルクリックすると、コンソール画面を表示せずに直接アプリが起動します。
-- **コマンドラインから起動する場合:**
-```bash
 python main_ui.py
 ```
 
----
+Windowsでは `Run_PixelStudio.bat` のダブルクリックでも起動できます。
+
+## 制作について (About this project)
+
+v2.3の実装にはAI（Claude）を活用しました。仕様の決定、見た目の比較、動作確認は自分で行っています。
 
 ## 📸 スクリーンショット / デモ (Screenshots & Demo)
+
+> ※以下の画像・動画は旧バージョン (v1.0) のものです。
 ### 1. アプリケーションUI・4言語切り替え (Application UI & Multi-language)
 <img width="400" height="400" alt="ui_demo" src="https://github.com/user-attachments/assets/8d3b2702-8307-4e1f-b4f9-1ea0bbfcb223" />
+
 ---
 
 ### 2. 静止画のピクセルアート変換 (Image to Pixel Art: Before & After)
@@ -105,6 +67,8 @@ python main_ui.py
 ---
 ### 4. アスキーアート描画アニメーション (ASCII Art Live Rendering Demo)
 <img width="400" height="400" alt="ASCII_Art_Output_preview" src="https://github.com/user-attachments/assets/434797ea-198d-4d76-b701-090de3a192ff" />
+
+---
 
 ## 📄 ライセンス (License)
 
